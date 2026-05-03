@@ -1,0 +1,222 @@
+[
+  {
+    "question_id": "1",
+    "query": "What is the cell membrane?",
+    "expected_answer": "I cannot answer this based on the provided context.",
+    "top_1_chunk_id": "fc132456-0747-4bf4-b29b-b3f1e42464f9",
+    "top_1_text": "#### 2.2.1 Cell membrane\u2009\u2014\u2009The universal feature of a cell\n\nThe cell membrane is a thin boundary that surrounds a cell and protects its contents. It defines the individuality of a cell and is also called the plasma membrane. The cell membrane is selectively permeable, which means it allows some substances to pass through it while blocking others. You have learnt how oxygen and carbon dioxide move across the membranes of alveoli in the lungs. How does the structure of the cell membrane in the cells of alveoli control the movement of substances across it?\n\nGrade 7",
+    "top_1_metadata": {
+      "section_path": "Chapter 2: Cell: The Building Block of Life > 2.2 1 Cell membrane\u2009\u2014\u2009The universal feature of a cell",
+      "page": "[4, 4]",
+      "chunk_id": "fc132456-0747-4bf4-b29b-b3f1e42464f9",
+      "subsection_number": "2.2",
+      "format": "markdown",
+      "sub_chunk_index": 0,
+      "subsection_name": "1 Cell membrane\u2009\u2014\u2009The universal feature of a cell",
+      "token_count": 121,
+      "source": "iesc102.pdf",
+      "chapter_name": "Cell: The Building Block of Life",
+      "chapter_number": "2",
+      "block_type": "Standard"
+    },
+    "manual_yes_no": "YES"
+  },
+  {
+    "question_id": "2",
+    "query": "What is the function of the nucleus?",
+    "expected_answer": "I cannot answer this based on the provided context.",
+    "top_1_chunk_id": "c3195c6d-e373-4472-862c-1ab8abb00238",
+    "top_1_text": "#### 2.3.1 Why do eukaryotic cells need these organelles?\n\nEukaryotic cells carry out various life processes in different cell organelles independently at the same time.\n\nCell organelles help in building new materials, removing waste, and providing energy to the cell. They work together to perform all functions of a cell. In other words, a cell is like a tiny living factory, with each of its part doing a specific job.\n\nLet us explore these specialised structures present inside a cell.\n\nNucleus\n\n##### Nucleus\u2009\u2014\u2009House of coded instructions\n\nDouble-layered nuclear membrane\n\nNucleolus\n\nThe nucleus has a double-layered covering called the nuclear membrane, which has pores that allow the transfer of material between the nucleus and the cytoplasm. The nucleolus is the dense round body in the nucleus, where synthesis of ribosomal subunits take place. These subunits then exit the nucleus to cytoplasm where one large and one small subunits assemble to form ribosome (Fig. 2.11).\n\nNuclear pore\n\nNucleus\n\nChromatin\n\nChromatin\n\nChromosome\n\nFig. 2.11: Structure of a nucleus\n\nThe nucleus contains chromosomes, which are visible as rod-shaped structures only when the cell is about to divide. Chromosomes contain information for inheritance of characters from parents to the next generation in the form of DNA (Deoxyribonucleic acid) molecules. Chromosomes are composed of DNA and specific proteins. DNA molecules contain the genetic information. The functional segments of DNA are called genes. In a non-dividing cell, this DNA is present as part of chromatin material. Chromatin material is visible as an entangled mass of thread-like structures. Whenever the cell is about to divide, the chromatin material gets organised into chromosomes (Fig. 2.12).\n\nDNA\n\nFig. 2.12: From cell to DNA\n\n##### Threads of Curiosity\n\nSome cells are specialised to perform specific functions. For example, mature Red Blood Cells (RBCs) in humans do not have a nucleus (enucleate). The absence of a nucleus provides more space for haemoglobin, allowing it to transport a larger amount of oxygen to all cells of the body. Since they lack a nucleus, they cannot repair or divide themselves. As a result, their lifespan is short and they survive approximately for 120 days. Do you know any other cells without nucleus?\n\nProkaryotic cells do not have a well-defined nucleus. Their DNA is present as a single circular molecule associated with specific proteins. The region containing this genetic material is called the nucleoid.\n\n16 Exploration|Grade 9\n\nChapter-02.indd 16 03-Apr-26 7:27:57 PM\n#### Ribosomes\u2009\u2014\u2009The protein factories\n\nThese are tiny structures may be present either freely in the cytoplasm or attached to the endoplasmic reticulum. Ribosomes are the sites of protein synthesis.\n\nSmooth endoplasmic reticulum\n\n#### Endoplasmic Reticulum (ER)\u2009\u2014\u2009Manufacturing factory\n\nRough endoplasmic reticulum\n\nThe Endoplasmic Reticulum (ER) is a large organelle that spreads like a network within the cytoplasm of the cell. The ER is continuous with the outer membrane of nuclear envelop. The ER plays a key role in the synthesis and transport of proteins, fats (lipids), and some hormones in some of the specialised cell. The structure of the ER in a cell varies depending on its function. There are two types of ER:\n\nRibosome\n\napparatus\n\nGolgi\n\nPlasma membrane\n\ny Rough Endoplasmic Reticulum (RER): It looks rough under an electron microscope because it has ribosomes attached to its surface, and is mainly involved in protein synthesis and protein secretion (for example, in gland cells, such as pancreatic cells).\n\nVesicles\n\nFig. 2.13: Endoplasmic reticulum and Golgi apparatus\u2009\u2014\u2009pathway for protein processing and secretion\n\ny Smooth Endoplasmic Reticulum (SER): It does not have ribosomes on its surface, and therefore, looks smooth. It is involved in the synthesis, and storage of fats and hormones (Fig. 2.13).\n\n##### Meet a Scientist\n\nThe Golgi apparatus was first observed in 1898 by an Italian scientist, Camillo Golgi, in the nerve cells of a barn owl. Using special\n\n#### Golgi apparatus\u2009\u2014\u2009The packaging and shipping centres",
+    "top_1_metadata": {
+      "section_path": "Chapter 2: Cell: The Building Block of Life > 2.3 1 Why do eukaryotic cells need these organelles?",
+      "format": "markdown",
+      "chapter_number": "2",
+      "subsection_name": "1 Why do eukaryotic cells need these organelles?",
+      "subsection_number": "2.3",
+      "chunk_id": "c3195c6d-e373-4472-862c-1ab8abb00238",
+      "token_count": 957,
+      "chapter_name": "Cell: The Building Block of Life",
+      "sub_chunk_index": 0,
+      "source": "iesc102.pdf",
+      "block_type": "Standard",
+      "page": "[9, 11]"
+    },
+    "manual_yes_no": "NO"
+  },
+  {
+    "question_id": "3",
+    "query": "Explain the process of osmosis.",
+    "expected_answer": "Osmosis is the diffusion of water across a selectively permeable membrane. It is the net movement of water from an area with more water and less solute (dilute solution) to an area with less water and more solute (concentrated solution) until the concentrations in the two areas become equal.",
+    "top_1_chunk_id": "de925ecd-e5ad-4a5b-90e6-222cecb211a4",
+    "top_1_text": "##### Activity 2.2: Let us experiment\n\nExperimental set-up\n\nBeaker A Beaker B\n\n- 1. With the help of a kitchen knife, carefully cut a potato into two pieces of roughly equal size (Fig. 2.5).\n- 2. Measure and record the initial weight of both the pieces using a weighing balance.\n- 3. Put one piece of the potato in Beaker A with plain water.\n- 4. Put the other piece of the potato in Beaker B with 20 per cent salt or sugar solution.\n- 5. Leave them undisturbed for about an hour or until you notice a visible change in the size of the pieces.\n- 6. Measure and record the final weight of each piece.\n- 7. Calculate the difference between the initial and their final weights.\n\n\n(a) Initial (b)\n\n(a) Final (b)\n\nWhat do you observe? You may observe that\u2009\u2014\n\nFig. 2.5: Experimental set-up, and initial and final states of potato pieces in (a) plain water, and (b) 20 per cent salt solution\n\n- Beaker A\u2009\u2014 The potato piece swells.\n- Beaker B\u2009\u2014 The potato piece shrinks.\n\n\n- Chapter-02.indd 11 03-Apr-26 7:27:54 PM\nWhat do you infer? What do you expect in terms of changes in their weight? The weight of the potato piece in Beaker A has increased, while the weight of the potato piece in Beaker B has decreased. This happens because the cell membrane allows water to move in and out of the cell but not the sugar or salt molecules. Water moves from an area with more water and less solute (dilute solution) to an area with less water and more solute (concentrated solution) until the concentrations in the two areas become equal. This movement of water through a selectively permeable membrane is called osmosis. You have learnt in Activities 7.8 (dye spreading in water) and 7.9 (fragrance spreading in air) in Grade 8 that particles of matter intermix, due to a difference in their concentrations, also called a concentration gradient. Diffusion is the net movement of particles from a higher to a lower concentration (which occurs even without a membrane). Osmosis is the diffusion of water across a selectively permeable membrane. In plants, water from the soil enters root cells by this process of osmosis.",
+    "top_1_metadata": {
+      "section_path": "Chapter 2: Cell: The Building Block of Life > 2.2 1 Cell membrane\u2009\u2014\u2009The universal feature of a cell",
+      "subsection_number": "2.2",
+      "token_count": 516,
+      "chapter_name": "Cell: The Building Block of Life",
+      "sub_chunk_index": 0,
+      "chapter_number": "2",
+      "block_type": "Activity",
+      "source": "iesc102.pdf",
+      "subsection_name": "1 Cell membrane\u2009\u2014\u2009The universal feature of a cell",
+      "format": "markdown",
+      "chunk_id": "de925ecd-e5ad-4a5b-90e6-222cecb211a4",
+      "page": "[4, 5]"
+    },
+    "manual_yes_no": "YES"
+  },
+  {
+    "question_id": "4",
+    "query": "What is the difference between prokaryotic and eukaryotic cells?",
+    "expected_answer": "According to the provided context, the main differences between prokaryotic and eukaryotic cells are:\n\n1. Presence of a primitive nucleus (nucleoid): Prokaryotic cells have a primitive nucleus (nucleoid) without a membrane around it, whereas eukaryotic cells have a membrane-bound nucleus.\n2. Diameter of a typical cell: Prokaryotic cells are 1 to 10 \u00b5m in diameter, while eukaryotic cells are 10 to 100 \u00b5m in diameter.\n3. Number of cells in an organism: Prokaryotic cells are usually unicellular, while eukaryotic cells can be unicellular or multicellular.\n4. Presence of membrane-bound organelles: Prokaryotic cells lack membrane-bound organelles, whereas eukaryotic cells have them.\n5. Method of cell division: Eukaryotic cells divide in a more controlled and orderly manner by a process called mitosis.",
+    "top_1_chunk_id": "66ef5322-f0c6-444f-b366-5bf1e567ef7d",
+    "top_1_text": "##### Ready to Go Beyond\n\nTable 2.1: Comparison of different kinds of cells based on their structure\n\n|S. No.|Cell structures|Bacterial cell|Plant cell|Animal cell|\n|---|---|---|---|---|\n|1.|Cell membrane| | | |\n|2.|Cell wall| | | |\n|3.|Cytoplasm| | | |\n|4.|Well-defined nucleus (genetic material enclosed by a membrane)| | | |\n|5.|Primitive nucleus (nucleoid) (genetic material without membrane around it)| | | |\n|6.|Membrane-bound organelles| | | |\n\n\nViruses, viroids, and prions are acellular (no cells) infectious agents that are too small to be seen under a light microscope. Viruses are composed of some genetic material with a protein coat. Viroids lack protein coat around its genetic material, while prions are misfolded proteins which lack genetic material.\n\nTable 2.2: Comparison between prokaryotic and eukaryotic cells\n\n|Characteristics|Prokaryotic cell|Eukaryotic cell|\n|---|---|---|\n|Primitive nucleus|Present|Absent|\n|Diameter of a typical cell|1 to 10 \u00b5m|10 to 100 \u00b5m|\n|Number of cells in an organism|Usually unicellular|Can be unicellular or multicellular|\n|Membrane-bound organelles|Absent|Present|\n|Membrane-bound nucleus|Absent|Present|\n\n\n###### Which of the cells given in Fig. 2.10 fall under the categories of prokayotic and eukaryotic cells?",
+    "top_1_metadata": {
+      "format": "markdown",
+      "subsection_name": "The Cell Interior\u2009\u2014\u2009A Coordinated Working System",
+      "chunk_id": "66ef5322-f0c6-444f-b366-5bf1e567ef7d",
+      "sub_chunk_index": 0,
+      "page": "[8, 8]",
+      "chapter_name": "Cell: The Building Block of Life",
+      "source": "iesc102.pdf",
+      "token_count": 344,
+      "chapter_number": "2",
+      "subsection_number": "2.3",
+      "block_type": "Ready To Go Beyond",
+      "section_path": "Chapter 2: Cell: The Building Block of Life > 2.3 The Cell Interior\u2009\u2014\u2009A Coordinated Working System"
+    },
+    "manual_yes_no": "YES"
+  },
+  {
+    "question_id": "5",
+    "query": "What is cytoplasm?",
+    "expected_answer": "A semi-fluid, jelly-like substance.",
+    "top_1_chunk_id": "72ca0258-4a48-4939-aa3b-eca1356faa23",
+    "top_1_text": "###### Curiosity\n\ny a selectively permeable membrane called the plasma\n\n###### Chapter 9\n\nmembrane, y a semi-fluid, jelly-like substance called the cytoplasm, and y a prominent nucleus.\n\nIn addition to the nucleus, the cytoplasm contains several sub-cellular components called organelles, along with other substances present in it, most of which are only visible with an electron microscope.",
+    "top_1_metadata": {
+      "format": "markdown",
+      "block_type": "Curiosity",
+      "chapter_number": "2",
+      "chunk_id": "72ca0258-4a48-4939-aa3b-eca1356faa23",
+      "chapter_name": "Cell: The Building Block of Life",
+      "sub_chunk_index": 0,
+      "token_count": 82,
+      "source": "iesc102.pdf",
+      "section_path": "Chapter 2: Cell: The Building Block of Life > 2.3 The Cell Interior\u2009\u2014\u2009A Coordinated Working System",
+      "page": "[7, 7]",
+      "subsection_name": "The Cell Interior\u2009\u2014\u2009A Coordinated Working System",
+      "subsection_number": "2.3"
+    },
+    "manual_yes_no": "YES"
+  },
+  {
+    "question_id": "6",
+    "query": "Why is the plasma membrane called a selectively permeable membrane?",
+    "expected_answer": "The plasma membrane is called a selectively permeable membrane because it allows some substances to pass through it while blocking others.",
+    "top_1_chunk_id": "fc132456-0747-4bf4-b29b-b3f1e42464f9",
+    "top_1_text": "#### 2.2.1 Cell membrane\u2009\u2014\u2009The universal feature of a cell\n\nThe cell membrane is a thin boundary that surrounds a cell and protects its contents. It defines the individuality of a cell and is also called the plasma membrane. The cell membrane is selectively permeable, which means it allows some substances to pass through it while blocking others. You have learnt how oxygen and carbon dioxide move across the membranes of alveoli in the lungs. How does the structure of the cell membrane in the cells of alveoli control the movement of substances across it?\n\nGrade 7",
+    "top_1_metadata": {
+      "sub_chunk_index": 0,
+      "subsection_name": "1 Cell membrane\u2009\u2014\u2009The universal feature of a cell",
+      "source": "iesc102.pdf",
+      "section_path": "Chapter 2: Cell: The Building Block of Life > 2.2 1 Cell membrane\u2009\u2014\u2009The universal feature of a cell",
+      "chapter_number": "2",
+      "token_count": 121,
+      "block_type": "Standard",
+      "format": "markdown",
+      "page": "[4, 4]",
+      "chapter_name": "Cell: The Building Block of Life",
+      "chunk_id": "fc132456-0747-4bf4-b29b-b3f1e42464f9",
+      "subsection_number": "2.2"
+    },
+    "manual_yes_no": "YES"
+  },
+  {
+    "question_id": "7",
+    "query": "What are the characteristics of a plant cell wall?",
+    "expected_answer": "I cannot answer this based on the provided context.",
+    "top_1_chunk_id": "a163ae4b-b084-44e5-a342-acde37483228",
+    "top_1_text": "#### 2.2.2 Cell wall\u2009\u2014\u2009The outer covering of cells\n\nIn general, plants cannot move from place to place, so they need a rigid structure to withstand environmental stresses like wind and rain. Therefore, plant cells have an additional covering outside the cell membrane called a cell wall. The cell wall also helps leaves and flowers remain firm, and maintain their shapes and help plants stay upright. Although rigid the cell wall is permeable, which means water and some dissolved minerals can pass through it. Along with the selective permeability of the cell membrane, the permeability of the cell wall helps plant roots absorb water and nutrients from the soil.\n\n- (a)\n- (b)\n\n\nWhen we place a Rhoeo leaf or an onion peel in a concentrated sugar solution the plant cells lose water due to osmosis. However, the cells do not shrink in size because their rigid cell wall maintains their shape. The inner content of a cell shrinks as the cell membrane pulls away from the cell wall. This shows that the cell wall helps plant cells remain firm in their original shape.\n\nFig. 2.9: Cradle lily leaf peel cells (a) in water, and (b) in 20 per cent sugar solution\n\nAnimal cells, such as cheek cells do not have a cell wall. Therefore, when placed in a concentrated sugar solution, they lose water and shrink.\nWithout a rigid cell wall, animal cells can change shape easily. This cellular flexibility supports the overall movement and functioning of animal tissues.\n\nThe plant cell wall is primarily made of cellulose, a type of carbohydrate formed by many glucose units linked together. Cellulose in our diet acts as roughage, helping in digestion. Some microorganisms, like fungi and bacteria also have a cell wall to provide protection and structural support to their cells.\n\nPause and Ponder\n\n- 1. What argument would you give for the necessity of a cell wall in plants usually fixed in one place versus in animals usually moving from one place to the other?\n- 2. What consequences would you predict for a plant cell if its cell wall were to become as flexible as a cell membrane?\n- 3. Why is it important to cut the two potato pieces in roughly equal size and measure their initial weight before placing them in different liquids?",
+    "top_1_metadata": {
+      "format": "markdown",
+      "page": "[6, 7]",
+      "subsection_name": "2 Cell wall\u2009\u2014\u2009The outer covering of cells",
+      "section_path": "Chapter 2: Cell: The Building Block of Life > 2.2 2 Cell wall\u2009\u2014\u2009The outer covering of cells",
+      "chunk_id": "a163ae4b-b084-44e5-a342-acde37483228",
+      "source": "iesc102.pdf",
+      "subsection_number": "2.2",
+      "block_type": "List",
+      "chapter_name": "Cell: The Building Block of Life",
+      "token_count": 469,
+      "chapter_number": "2",
+      "sub_chunk_index": 0
+    },
+    "manual_yes_no": "YES"
+  },
+  {
+    "question_id": "8",
+    "query": "Where do cellular activities basically take place?",
+    "expected_answer": "I cannot answer this based on the provided context.",
+    "top_1_chunk_id": "c3195c6d-e373-4472-862c-1ab8abb00238",
+    "top_1_text": "#### 2.3.1 Why do eukaryotic cells need these organelles?\n\nEukaryotic cells carry out various life processes in different cell organelles independently at the same time.\n\nCell organelles help in building new materials, removing waste, and providing energy to the cell. They work together to perform all functions of a cell. In other words, a cell is like a tiny living factory, with each of its part doing a specific job.\n\nLet us explore these specialised structures present inside a cell.\n\nNucleus\n\n##### Nucleus\u2009\u2014\u2009House of coded instructions\n\nDouble-layered nuclear membrane\n\nNucleolus\n\nThe nucleus has a double-layered covering called the nuclear membrane, which has pores that allow the transfer of material between the nucleus and the cytoplasm. The nucleolus is the dense round body in the nucleus, where synthesis of ribosomal subunits take place. These subunits then exit the nucleus to cytoplasm where one large and one small subunits assemble to form ribosome (Fig. 2.11).\n\nNuclear pore\n\nNucleus\n\nChromatin\n\nChromatin\n\nChromosome\n\nFig. 2.11: Structure of a nucleus\n\nThe nucleus contains chromosomes, which are visible as rod-shaped structures only when the cell is about to divide. Chromosomes contain information for inheritance of characters from parents to the next generation in the form of DNA (Deoxyribonucleic acid) molecules. Chromosomes are composed of DNA and specific proteins. DNA molecules contain the genetic information. The functional segments of DNA are called genes. In a non-dividing cell, this DNA is present as part of chromatin material. Chromatin material is visible as an entangled mass of thread-like structures. Whenever the cell is about to divide, the chromatin material gets organised into chromosomes (Fig. 2.12).\n\nDNA\n\nFig. 2.12: From cell to DNA\n\n##### Threads of Curiosity\n\nSome cells are specialised to perform specific functions. For example, mature Red Blood Cells (RBCs) in humans do not have a nucleus (enucleate). The absence of a nucleus provides more space for haemoglobin, allowing it to transport a larger amount of oxygen to all cells of the body. Since they lack a nucleus, they cannot repair or divide themselves. As a result, their lifespan is short and they survive approximately for 120 days. Do you know any other cells without nucleus?\n\nProkaryotic cells do not have a well-defined nucleus. Their DNA is present as a single circular molecule associated with specific proteins. The region containing this genetic material is called the nucleoid.\n\n16 Exploration|Grade 9\n\nChapter-02.indd 16 03-Apr-26 7:27:57 PM\n#### Ribosomes\u2009\u2014\u2009The protein factories\n\nThese are tiny structures may be present either freely in the cytoplasm or attached to the endoplasmic reticulum. Ribosomes are the sites of protein synthesis.\n\nSmooth endoplasmic reticulum\n\n#### Endoplasmic Reticulum (ER)\u2009\u2014\u2009Manufacturing factory\n\nRough endoplasmic reticulum\n\nThe Endoplasmic Reticulum (ER) is a large organelle that spreads like a network within the cytoplasm of the cell. The ER is continuous with the outer membrane of nuclear envelop. The ER plays a key role in the synthesis and transport of proteins, fats (lipids), and some hormones in some of the specialised cell. The structure of the ER in a cell varies depending on its function. There are two types of ER:\n\nRibosome\n\napparatus\n\nGolgi\n\nPlasma membrane\n\ny Rough Endoplasmic Reticulum (RER): It looks rough under an electron microscope because it has ribosomes attached to its surface, and is mainly involved in protein synthesis and protein secretion (for example, in gland cells, such as pancreatic cells).\n\nVesicles\n\nFig. 2.13: Endoplasmic reticulum and Golgi apparatus\u2009\u2014\u2009pathway for protein processing and secretion\n\ny Smooth Endoplasmic Reticulum (SER): It does not have ribosomes on its surface, and therefore, looks smooth. It is involved in the synthesis, and storage of fats and hormones (Fig. 2.13).\n\n##### Meet a Scientist\n\nThe Golgi apparatus was first observed in 1898 by an Italian scientist, Camillo Golgi, in the nerve cells of a barn owl. Using special\n\n#### Golgi apparatus\u2009\u2014\u2009The packaging and shipping centres",
+    "top_1_metadata": {
+      "subsection_number": "2.3",
+      "section_path": "Chapter 2: Cell: The Building Block of Life > 2.3 1 Why do eukaryotic cells need these organelles?",
+      "format": "markdown",
+      "chapter_number": "2",
+      "page": "[9, 11]",
+      "chapter_name": "Cell: The Building Block of Life",
+      "token_count": 957,
+      "block_type": "Standard",
+      "source": "iesc102.pdf",
+      "chunk_id": "c3195c6d-e373-4472-862c-1ab8abb00238",
+      "subsection_name": "1 Why do eukaryotic cells need these organelles?",
+      "sub_chunk_index": 0
+    },
+    "manual_yes_no": "NO"
+  },
+  {
+    "question_id": "9",
+    "query": "How do substances like carbon dioxide move in and out of a cell?",
+    "expected_answer": "According to the provided context, the cell membrane is selectively permeable, which means it allows some substances to pass through it while blocking others. The structure of the cell membrane, specifically the lipid bilayer with proteins embedded in it, acts like a gatekeeper in helping substances pass through. This is mentioned in Chunk 2: 'y proteins in the membrane act like gatekeepers in helping substances pass through.'",
+    "top_1_chunk_id": "09b84d47-9523-4e43-b38c-e46a85249c87",
+    "top_1_text": "##### What if\u2009...\n\na cell is kept in salt or sugar solutions of different concentrations?\n\nSolute concentration of extracellular medium = Solute concentration of intracellular medium\u2009\u2014\u2009Isotonic solution\n\nIsotonic\n\nsolution\n\nSolute concentration of extracellular medium < Solute concentration of intracellular medium\u2009\u2014\u2009Hypotonic solution\n\nHypotonic\n\nsolution\n\nSolute concentration of extracellular medium > Solute concentration of intracellular medium\u2009\u2014\u2009Hypertonic solution\n\nHypertonic\n\nsolution\n\nFig. 2.6: Effect of solutions of different concentrations on a cell\n\nStructurally, the cell membrane is extremely thin, about 7 to 10 nanometres (nm) thick (1 nanometre = 0.000001 mm). It is made up of lipids (fats) and proteins. The fluid-mosaic model explains its structure (Fig. 2.7)\u2009:\n\nVarious types of proteins\n\n| | |\n|---|---|\n| | |\n\n\nLipid bilayer\n\ny The membrane has a lipid bilayer (two layers of special fat molecules with water attracting heads outwards and water repelling tails inwards) with proteins embedded in them.\n\nFig. 2.7: Structure of a cell membrane\n\ny The molecules can move sideways, flip and rotate within the membrane.\n\nHence, it is fluid.\n\ny Proteins in the membrane act like gatekeepers in helping substances\n\npass through.\n\n12 Exploration|Grade 9\n\n- Chapter-02.indd 12 03-Apr-26 7:27:55 PM\ny Since the molecules are arranged like tiles in a mosaic, it is called the\n\n###### \u2018mosaic\u2019 model.\n\nAll living cells communicate with their surroundings and their neighbouring cells through the cell membrane. However, cells of plant, fungi, and bacteria have an additional layer around the cell membrane, called the cell wall. What do you think is the necessity of the cell wall in these cells?",
+    "top_1_metadata": {
+      "section_path": "Chapter 2: Cell: The Building Block of Life > 2.2 1 Cell membrane\u2009\u2014\u2009The universal feature of a cell",
+      "format": "markdown",
+      "token_count": 418,
+      "chunk_id": "09b84d47-9523-4e43-b38c-e46a85249c87",
+      "source": "iesc102.pdf",
+      "page": "[5, 6]",
+      "block_type": "What If",
+      "sub_chunk_index": 0,
+      "subsection_number": "2.2",
+      "chapter_number": "2",
+      "chapter_name": "Cell: The Building Block of Life",
+      "subsection_name": "1 Cell membrane\u2009\u2014\u2009The universal feature of a cell"
+    },
+    "manual_yes_no": "NO"
+  },
+  {
+    "question_id": "10",
+    "query": "What is the definition of diffusion?",
+    "expected_answer": "Diffusion is the net movement of particles from a higher to a lower concentration (which occurs even without a membrane).",
+    "top_1_chunk_id": "de925ecd-e5ad-4a5b-90e6-222cecb211a4",
+    "top_1_text": "##### Activity 2.2: Let us experiment\n\nExperimental set-up\n\nBeaker A Beaker B\n\n- 1. With the help of a kitchen knife, carefully cut a potato into two pieces of roughly equal size (Fig. 2.5).\n- 2. Measure and record the initial weight of both the pieces using a weighing balance.\n- 3. Put one piece of the potato in Beaker A with plain water.\n- 4. Put the other piece of the potato in Beaker B with 20 per cent salt or sugar solution.\n- 5. Leave them undisturbed for about an hour or until you notice a visible change in the size of the pieces.\n- 6. Measure and record the final weight of each piece.\n- 7. Calculate the difference between the initial and their final weights.\n\n\n(a) Initial (b)\n\n(a) Final (b)\n\nWhat do you observe? You may observe that\u2009\u2014\n\nFig. 2.5: Experimental set-up, and initial and final states of potato pieces in (a) plain water, and (b) 20 per cent salt solution\n\n- Beaker A\u2009\u2014 The potato piece swells.\n- Beaker B\u2009\u2014 The potato piece shrinks.\n\n\n- Chapter-02.indd 11 03-Apr-26 7:27:54 PM\nWhat do you infer? What do you expect in terms of changes in their weight? The weight of the potato piece in Beaker A has increased, while the weight of the potato piece in Beaker B has decreased. This happens because the cell membrane allows water to move in and out of the cell but not the sugar or salt molecules. Water moves from an area with more water and less solute (dilute solution) to an area with less water and more solute (concentrated solution) until the concentrations in the two areas become equal. This movement of water through a selectively permeable membrane is called osmosis. You have learnt in Activities 7.8 (dye spreading in water) and 7.9 (fragrance spreading in air) in Grade 8 that particles of matter intermix, due to a difference in their concentrations, also called a concentration gradient. Diffusion is the net movement of particles from a higher to a lower concentration (which occurs even without a membrane). Osmosis is the diffusion of water across a selectively permeable membrane. In plants, water from the soil enters root cells by this process of osmosis.",
+    "top_1_metadata": {
+      "format": "markdown",
+      "page": "[4, 5]",
+      "sub_chunk_index": 0,
+      "chapter_name": "Cell: The Building Block of Life",
+      "chapter_number": "2",
+      "token_count": 516,
+      "source": "iesc102.pdf",
+      "subsection_name": "1 Cell membrane\u2009\u2014\u2009The universal feature of a cell",
+      "section_path": "Chapter 2: Cell: The Building Block of Life > 2.2 1 Cell membrane\u2009\u2014\u2009The universal feature of a cell",
+      "subsection_number": "2.2",
+      "block_type": "Activity",
+      "chunk_id": "de925ecd-e5ad-4a5b-90e6-222cecb211a4"
+    },
+    "manual_yes_no": "YES"
+  }
+]
