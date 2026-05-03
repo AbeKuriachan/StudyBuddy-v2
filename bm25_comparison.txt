@@ -1,0 +1,249 @@
+================ Question 1 ================
+Q: What is the cell membrane?
+
+--- BEFORE (Wk9 Chunks) ---
+Result 1 (Score: 4.16):
+ID: 2e5f8a04-1623-462f-b590-48640131e600
+Metadata: {'chapter': None, 'section': {'number': '2.2', 'title': 'Structure of a Cell'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [5, 5]}
+Text: on a cell solution solution solution what if... structurally, the cell membrane is extremely thin, about 7 to 10 nanometres ( nm ) thick ( 1 nanometre...
+
+Result 2 (Score: 3.97):
+ID: e4fe4060-9548-4d9f-a87f-da6c7b781699
+Metadata: {'chapter': None, 'section': {'number': '2.1', 'title': 'How to Study Cells'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [2, 2]}
+Text: in all living organisms. this makes us wonder how such tiny cells perform so many different activities. what are the different components of a cell? h...
+
+Result 3 (Score: 3.95):
+ID: 33c1baa8-d733-4f9d-823b-74ace0c3f045
+Metadata: {'chapter': None, 'section': {'number': '2.2', 'title': 'Structure of a Cell'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [4, 4]}
+Text: exchange materials and respond to their environment through cell membrane. 2. 2. 1 cell membrane — the universal feature of a cell the cell membrane i...
+
+--- AFTER (Wk10 Chunks) ---
+Result 1 (Score: 6.47):
+ID: 28848b42-4823-4954-8fe9-ad16d51f7e9a
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [16, 20], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.5', 'subsection_name': '1 Do cells grow and reproduce forever?', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.5 1 Do cells grow and reproduce forever?', 'block_type': 'Ready To Go Beyond', 'chunk_id': '28848b42-4823-4954-8fe9-ad16d51f7e9a', 'sub_chunk_index': 2, 'token_count': 706}
+Text: - 11. Identify the pair that incorrectly matches the cell organelle with its function.
+
+- (i) Ribosome — Protein synthesis
+- (ii) SER — Lipid and cell...
+
+Result 2 (Score: 6.34):
+ID: 09b84d47-9523-4e43-b38c-e46a85249c87
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [5, 6], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.2', 'subsection_name': '1 Cell membrane\u2009—\u2009The universal feature of a cell', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.2 1 Cell membrane\u2009—\u2009The universal feature of a cell', 'block_type': 'What If', 'chunk_id': '09b84d47-9523-4e43-b38c-e46a85249c87', 'sub_chunk_index': 0, 'token_count': 418}
+Text: ##### What if ...
+
+a cell is kept in salt or sugar solutions of different concentrations?
+
+Solute concentration of extracellular medium = Solute conce...
+
+Result 3 (Score: 6.20):
+ID: a163ae4b-b084-44e5-a342-acde37483228
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [6, 7], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.2', 'subsection_name': '2 Cell wall\u2009—\u2009The outer covering of cells', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.2 2 Cell wall\u2009—\u2009The outer covering of cells', 'block_type': 'List', 'chunk_id': 'a163ae4b-b084-44e5-a342-acde37483228', 'sub_chunk_index': 0, 'token_count': 469}
+Text: #### 2.2.2 Cell wall — The outer covering of cells
+
+In general, plants cannot move from place to place, so they need a rigid structure to withstand en...
+
+================ Question 2 ================
+Q: What is the function of the nucleus?
+
+--- BEFORE (Wk9 Chunks) ---
+Result 1 (Score: 6.44):
+ID: 8013a58a-93a7-4a83-9c63-101bb816f1ca
+Metadata: {'chapter': None, 'section': {'number': '2.1', 'title': 'How to Study Cells'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [2, 2]}
+Text: a cell multiply? think it over cell : the building block of life 9 functions forms tissues. different tissues are organised to form an organ and sever...
+
+Result 2 (Score: 5.98):
+ID: 63992065-3cf8-43ac-832e-3105da2fb603
+Metadata: {'chapter': None, 'section': {'number': '2.1', 'title': 'How to Study Cells'}, 'content_type': 'End-of-chapter Q', 'token_count': 100, 'page_range': [2, 2]}
+Text: distinct ; otherwise, they appear as a single point. this is called the limit of resolution of the human eye, which is 0. 1 mm. a cell is usually too ...
+
+Result 3 (Score: 5.64):
+ID: 86976e1d-dc13-4437-919b-642388b56565
+Metadata: {'chapter': None, 'section': {'number': '2.2', 'title': 'Structure of a Cell'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [4, 4]}
+Text: fig. 2. 4 ). 2. 2 structure of a cell you have learnt that cells are organised into specialised tissues and organs, and collectively perform specific ...
+
+--- AFTER (Wk10 Chunks) ---
+Result 1 (Score: 9.80):
+ID: cbf1c9f8-40b3-47c0-9798-be411030838d
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [2, 2], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.1', 'subsection_name': 'How to Study Cells?', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.1 How to Study Cells?', 'block_type': 'Standard', 'chunk_id': 'cbf1c9f8-40b3-47c0-9798-be411030838d', 'sub_chunk_index': 0, 'token_count': 305}
+Text: ### 2.1 How to Study Cells?
+
+What do we call the ability of the human eye to see two very close objects as separate and distinct? Imagine two tiny dot...
+
+Result 2 (Score: 9.12):
+ID: c3195c6d-e373-4472-862c-1ab8abb00238
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [9, 11], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.3', 'subsection_name': '1 Why do eukaryotic cells need these organelles?', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.3 1 Why do eukaryotic cells need these organelles?', 'block_type': 'Standard', 'chunk_id': 'c3195c6d-e373-4472-862c-1ab8abb00238', 'sub_chunk_index': 0, 'token_count': 957}
+Text: #### 2.3.1 Why do eukaryotic cells need these organelles?
+
+Eukaryotic cells carry out various life processes in different cell organelles independentl...
+
+Result 3 (Score: 8.81):
+ID: 1d5beb3b-7edf-4eba-826e-81c7345e50da
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [16, 20], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.5', 'subsection_name': '1 Do cells grow and reproduce forever?', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.5 1 Do cells grow and reproduce forever?', 'block_type': 'Ready To Go Beyond', 'chunk_id': '1d5beb3b-7edf-4eba-826e-81c7345e50da', 'sub_chunk_index': 1, 'token_count': 934}
+Text: - (i) Controlling all the activities of a cell.
+- (ii) Site of cellular respiration.
+- (iii) Storage organelle that also provides rigidity to the cell...
+
+================ Question 3 ================
+Q: Explain the process of osmosis.
+
+--- BEFORE (Wk9 Chunks) ---
+Result 1 (Score: 16.99):
+ID: cbbcc92e-c047-42e3-9c86-75e18d407dde
+Metadata: {'chapter': None, 'section': {'number': '2.2', 'title': 'Structure of a Cell'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [5, 5]}
+Text: , also called a concentration gradient. diffusion is the net movement of particles from a higher to a lower concentration ( which occurs even without ...
+
+Result 2 (Score: 10.62):
+ID: f01c2b6d-af90-4550-9605-4e3b3e9898b9
+Metadata: {'chapter': None, 'section': {'number': '2.2', 'title': 'Structure of a Cell'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [5, 5]}
+Text: less water and more solute ( concentrated solution ) until the concentrations in the two areas become equal. this movement of water through a selectiv...
+
+Result 3 (Score: 3.86):
+ID: 2aff7b4b-4981-4e11-9f5c-95a2d6cabebc
+Metadata: {'chapter': None, 'section': {'number': '2.2', 'title': 'Structure of a Cell'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [4, 4]}
+Text: . you have learnt how oxygen and carbon dioxide move across the membranes of alveoli in the lungs. how does the structure of the cell membrane in the ...
+
+--- AFTER (Wk10 Chunks) ---
+Result 1 (Score: 15.44):
+ID: de925ecd-e5ad-4a5b-90e6-222cecb211a4
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [4, 5], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.2', 'subsection_name': '1 Cell membrane\u2009—\u2009The universal feature of a cell', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.2 1 Cell membrane\u2009—\u2009The universal feature of a cell', 'block_type': 'Activity', 'chunk_id': 'de925ecd-e5ad-4a5b-90e6-222cecb211a4', 'sub_chunk_index': 0, 'token_count': 516}
+Text: ##### Activity 2.2: Let us experiment
+
+Experimental set-up
+
+Beaker A Beaker B
+
+- 1. With the help of a kitchen knife, carefully cut a potato into two ...
+
+Result 2 (Score: 9.96):
+ID: a163ae4b-b084-44e5-a342-acde37483228
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [6, 7], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.2', 'subsection_name': '2 Cell wall\u2009—\u2009The outer covering of cells', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.2 2 Cell wall\u2009—\u2009The outer covering of cells', 'block_type': 'List', 'chunk_id': 'a163ae4b-b084-44e5-a342-acde37483228', 'sub_chunk_index': 0, 'token_count': 469}
+Text: #### 2.2.2 Cell wall — The outer covering of cells
+
+In general, plants cannot move from place to place, so they need a rigid structure to withstand en...
+
+Result 3 (Score: 9.44):
+ID: e687af38-3395-4125-b423-af507a32c1f4
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [16, 20], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.5', 'subsection_name': '1 Do cells grow and reproduce forever?', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.5 1 Do cells grow and reproduce forever?', 'block_type': 'Ready To Go Beyond', 'chunk_id': 'e687af38-3395-4125-b423-af507a32c1f4', 'sub_chunk_index': 0, 'token_count': 848}
+Text: ##### Ready to Go Beyond
+
+How do cells monitor their growth to maintain a balance?
+
+Cells also have natural ways of dying to maintain a balance. Progr...
+
+================ Question 4 ================
+Q: What is the difference between prokaryotic and eukaryotic cells?
+
+--- BEFORE (Wk9 Chunks) ---
+Result 1 (Score: 6.97):
+ID: a5c83fc1-02a2-4fba-b850-946bfb13b224
+Metadata: {'chapter': None, 'section': {'number': '2.2', 'title': 'Structure of a Cell'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [4, 4]}
+Text: . 6. measure and record the final weight of each piece. 7. calculate the difference between the initial and their final weights. what do you observe? ...
+
+Result 2 (Score: 5.37):
+ID: 301c16e4-b3b8-4159-9c94-0698545fa0e1
+Metadata: {'chapter': None, 'section': {'number': '2.2', 'title': 'Structure of a Cell'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [4, 4]}
+Text: . 2. measure and record the initial weight of both the pieces using a weighing balance. 3. put one piece of the potato in beaker a with plain water. 4...
+
+Result 3 (Score: 5.04):
+ID: 3789aa8a-ca22-4e1e-8cd9-c4cacf4af177
+Metadata: {'chapter': None, 'section': {'number': '2.1', 'title': 'How to Study Cells'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [3, 3]}
+Text: the objective lens have the magnifying power of 10x, then the total magnification will be 100x. this means that a cell with an estimated size of 200 µ...
+
+--- AFTER (Wk10 Chunks) ---
+Result 1 (Score: 22.00):
+ID: 66ef5322-f0c6-444f-b366-5bf1e567ef7d
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [8, 8], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.3', 'subsection_name': 'The Cell Interior\u2009—\u2009A Coordinated Working System', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.3 The Cell Interior\u2009—\u2009A Coordinated Working System', 'block_type': 'Ready To Go Beyond', 'chunk_id': '66ef5322-f0c6-444f-b366-5bf1e567ef7d', 'sub_chunk_index': 0, 'token_count': 344}
+Text: ##### Ready to Go Beyond
+
+Table 2.1: Comparison of different kinds of cells based on their structure
+
+|S. No.|Cell structures|Bacterial cell|Plant cel...
+
+Result 2 (Score: 21.72):
+ID: 57f07ba7-8ca4-4ef3-9a39-1d4d4ea8bfb8
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [7, 8], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.3', 'subsection_name': 'The Cell Interior\u2009—\u2009A Coordinated Working System', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.3 The Cell Interior\u2009—\u2009A Coordinated Working System', 'block_type': 'Activity', 'chunk_id': '57f07ba7-8ca4-4ef3-9a39-1d4d4ea8bfb8', 'sub_chunk_index': 0, 'token_count': 353}
+Text: ##### Activity 2.4: Let us study
+
+Lysosome
+
+Vacuole
+
+Cell membrane Vacuole
+
+Nucleus
+
+Nucleolus Chloroplast
+
+Endoplasmic reticulum
+
+Cell wall
+
+Mitochon...
+
+Result 3 (Score: 19.49):
+ID: 5e38fa3e-225e-40fd-9a84-07fbfb6c5608
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [13, 14], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.4', 'subsection_name': 'How do Normal Cells Grow and Divide?', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.4 How do Normal Cells Grow and Divide?', 'block_type': 'Activity', 'chunk_id': '5e38fa3e-225e-40fd-9a84-07fbfb6c5608', 'sub_chunk_index': 0, 'token_count': 530}
+Text: #### Activity 2.5: Let us enhance our skills
+
+- 1. Take a jar and fill it up with plain water.
+- 2. Now, place an onion bulb over the jar in such a wa...
+
+================ Question 5 ================
+Q: What is cytoplasm?
+
+--- BEFORE (Wk9 Chunks) ---
+Result 1 (Score: 2.57):
+ID: ba1ee610-a668-4e8b-b975-e62d89ba5c01
+Metadata: {'chapter': None, 'section': {'number': '2.2', 'title': 'Structure of a Cell'}, 'content_type': 'Concept', 'token_count': 42, 'page_range': [5, 5]}
+Text: lipid bilayer various types of proteins mung bean seeds are kept in a concentrated solution after soaking in water for 12 hours? what will happen to t...
+
+Result 2 (Score: 2.22):
+ID: b8c3ca6b-022f-4ec3-ac05-573e68535d29
+Metadata: {'chapter': None, 'section': {'number': '2.1', 'title': 'How to Study Cells'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [2, 3]}
+Text: molecules atoms 10 m 1 m 0. 1 m 1 cm 1 mm 100 µm 10 µm 1 µm 10 nm 100 nm 1 nm 0. 1 nm unaided eye light microscope electron microscope c amoeba neem t...
+
+Result 3 (Score: 2.20):
+ID: e4fe4060-9548-4d9f-a87f-da6c7b781699
+Metadata: {'chapter': None, 'section': {'number': '2.1', 'title': 'How to Study Cells'}, 'content_type': 'Concept', 'token_count': 100, 'page_range': [2, 2]}
+Text: in all living organisms. this makes us wonder how such tiny cells perform so many different activities. what are the different components of a cell? h...
+
+--- AFTER (Wk10 Chunks) ---
+Result 1 (Score: 7.65):
+ID: c3195c6d-e373-4472-862c-1ab8abb00238
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [9, 11], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.3', 'subsection_name': '1 Why do eukaryotic cells need these organelles?', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.3 1 Why do eukaryotic cells need these organelles?', 'block_type': 'Standard', 'chunk_id': 'c3195c6d-e373-4472-862c-1ab8abb00238', 'sub_chunk_index': 0, 'token_count': 957}
+Text: #### 2.3.1 Why do eukaryotic cells need these organelles?
+
+Eukaryotic cells carry out various life processes in different cell organelles independentl...
+
+Result 2 (Score: 7.38):
+ID: 57f07ba7-8ca4-4ef3-9a39-1d4d4ea8bfb8
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [7, 8], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.3', 'subsection_name': 'The Cell Interior\u2009—\u2009A Coordinated Working System', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.3 The Cell Interior\u2009—\u2009A Coordinated Working System', 'block_type': 'Activity', 'chunk_id': '57f07ba7-8ca4-4ef3-9a39-1d4d4ea8bfb8', 'sub_chunk_index': 0, 'token_count': 353}
+Text: ##### Activity 2.4: Let us study
+
+Lysosome
+
+Vacuole
+
+Cell membrane Vacuole
+
+Nucleus
+
+Nucleolus Chloroplast
+
+Endoplasmic reticulum
+
+Cell wall
+
+Mitochon...
+
+Result 3 (Score: 7.22):
+ID: 72ca0258-4a48-4939-aa3b-eca1356faa23
+Metadata: {'source': 'iesc102.pdf', 'format': 'markdown', 'page': [7, 7], 'chapter_number': '2', 'chapter_name': 'Cell: The Building Block of Life', 'subsection_number': '2.3', 'subsection_name': 'The Cell Interior\u2009—\u2009A Coordinated Working System', 'section_path': 'Chapter 2: Cell: The Building Block of Life > 2.3 The Cell Interior\u2009—\u2009A Coordinated Working System', 'block_type': 'Curiosity', 'chunk_id': '72ca0258-4a48-4939-aa3b-eca1356faa23', 'sub_chunk_index': 0, 'token_count': 82}
+Text: ###### Curiosity
+
+y a selectively permeable membrane called the plasma
+
+###### Chapter 9
+
+membrane, y a semi-fluid, jelly-like substance called the cy...
+
