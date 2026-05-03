@@ -1,0 +1,8 @@
+outputs/chroma_db/
+*.log
+.env
+chroma_db/
+chroma_wk10/
+.idea/
+__pycache__/
+.ipynb_checkpoints/

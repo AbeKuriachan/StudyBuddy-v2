@@ -1,0 +1,6 @@
+jdk4py
+opendataloader-pdf
+langchain-opendataloader-pdf
+langchain-core
+langchain-community
+tiktoken
