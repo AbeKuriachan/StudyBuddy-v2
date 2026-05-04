@@ -6,3 +6,6 @@ chroma_wk10/
 .idea/
 __pycache__/
 .ipynb_checkpoints/
+wk10_chunks.json
+retrieval_log.json
+bm25_comparison.txt

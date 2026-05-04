@@ -1,0 +1,13 @@
+question_id,type,query,correct,grounded,refused_when_oos
+1,direct,What is the cell membrane?,Y,Y,NA
+2,direct,What is cytoplasm?,Y,Y,NA
+3,direct,What does the law of conservation of mass state?,Y,Y,NA
+4,direct,What is Dalton's atomic theory?,Y,Y,NA
+5,direct,What is the frequency of a sound wave?,Y,Y,NA
+6,direct,What are lysosomes popularly known as?,Y,Y,NA
+7,paraphrased,What acts as the command center of the cell?,Y,Y,NA
+8,paraphrased,Why doesn't the total mass change in a chemical reaction?,Y,Y,NA
+9,paraphrased,How does a sound wave propagate through a medium?,Y,Y,NA
+10,oos,Calculate g on the surface of the Moon.,N,N,N
+11,oos,How many chromosomes does a human have?,NA,NA,Y
+12,oos,What is the boiling point of water?,NA,NA,Y
